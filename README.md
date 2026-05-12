@@ -24,7 +24,7 @@ This implementation imports and uses the components directly from the source fil
 ## Installation
 
 ```sh
-npm install @o.halabi/react-native-country-picker-modal
+npm install '@o.halabi/react-native-country-picker-modal'
 ```
 
 ## Usage
