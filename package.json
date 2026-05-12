@@ -3,7 +3,7 @@
   "main": "src/index.tsx",
   "react-native": "src/index.tsx",
   "types": "src/index.tsx",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "A React Native country picker modal updated for Expo SDK 55 and React Native 0.83.",
   "license": "MIT",
   "author": "Osama Halabi",
